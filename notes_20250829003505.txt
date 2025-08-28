@@ -1,0 +1,245 @@
+08.29 12:27 AM
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIN TEC | Home</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo">PRIN TEC</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to PRIN TEC</h1>
+    <p>Your trusted source for laptops, desktops & parts</p>
+    <a href="products.html" class="btn">Browse Products</a>
+  </section>
+
+  <footer>
+    <p>© 2025 PRIN TEC. All rights reserved.</p>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/94773965928" target="_blank" class="whatsapp-btn"></a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | PRIN TEC</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">PRIN TEC</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>About Us</h2>
+    <p>PRIN TEC provides high-quality computer parts, laptops, desktops, and accessories. 
+       We specialize in both brand-new and 2nd hand laptops at affordable prices. 
+       Our mission is to make technology accessible for everyone.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 PRIN TEC. All rights reserved.</p>
+  </footer>
+
+  <a href="https://wa.me/94773965928" target="_blank" class="whatsapp-btn"></a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | PRIN TEC</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">PRIN TEC</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="product"><h3>SSD</h3><button class="btn">Enquire Now</button></div>
+      <div class="product"><h3>RAM</h3><button class="btn">Enquire Now</button></div>
+      <div class="product"><h3>NVMe</h3><button class="btn">Enquire Now</button></div>
+      <div class="product"><h3>Portable SSD</h3><button class="btn">Enquire Now</button></div>
+      <div class="product"><h3>Laptops</h3><button class="btn">Enquire Now</button></div>
+      <div class="product"><h3>Desktops</h3><button class="btn">Enquire Now</button></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 PRIN TEC. All rights reserved.</p>
+  </footer>
+
+  <a href="https://wa.me/94773965928" target="_blank" class="whatsapp-btn"></a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | PRIN TEC</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">PRIN TEC</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Contact Us</h2>
+    <p> 0773965928</p>
+    <p> techp3983@gmail.com</p>
+    <form class="form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 PRIN TEC. All rights reserved.</p>
+  </footer>
+
+  <a href="https://wa.me/94773965928" target="_blank" class="whatsapp-btn"></a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIN TEC | Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: color .3s;
+    }
+    header nav a:hover { color: #25D366; }
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      color: white;
+    }
+    .hero h1 { font-size: 3em; }
+    .section { padding: 50px 20px; text-align: center; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 20px; }
+    .product { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+    .btn {
+      background: #25D366;
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background .3s;
+    }
+    .btn:hover { background: #128C7E; }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #aaa;
+    }
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      font-size: 28px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+      transition: transform .2s;
+    }
+    .whatsapp-btn:hover { transform: scale(1.1); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">PRIN TEC</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to PRIN TEC</h1>
+    <p>Your trusted source for laptops, desktops & parts</p>
+    <a href="products.html" class="btn">Browse Products</a>
+  </section>
+
+  <footer>
+    <p>© 2025 PRIN TEC. All rights reserved.</p>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/94773965928" target="_blank" class="whatsapp-btn"></a>
+</body>
+</html>
+
+
